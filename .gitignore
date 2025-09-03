@@ -1,0 +1,22 @@
+# WordPress core
+wp_data/wp-admin/
+wp_data/wp-includes/
+
+# Uploads
+wp_data/wp-content/uploads/
+
+# Cache / tmp
+wp_data/wp-content/cache/
+*.log
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Composer / Node
+node_modules/
+vendor/
+
+# Docker volumes
+db_data/
