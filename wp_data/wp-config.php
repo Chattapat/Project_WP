@@ -1,4 +1,12 @@
 <?php
+
+// BEGIN iThemes Security - Do not modify or remove this line
+// iThemes Security Config Details: 2
+define( 'DISALLOW_FILE_EDIT', true ); // Disable File Editor - Security > Settings > WordPress Tweaks > File Editor
+// END iThemes Security - Do not modify or remove this line
+
+define( 'ITSEC_ENCRYPTION_KEY', 'bEh5I2I4eC8udCplQn5DT1Mmay05LXpXKl8qZmsvbUUubH1HXUBkR1F9VHVzaXRpM0RWWzJ8fUIuRSQvcSt3ew==' );
+
 /**
  * The base configuration for WordPress
  *
